@@ -1,0 +1,75 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Evil Dead - Hail to the King",
+    "id": "SLES-03428",
+    "boot_exe": "SLES_034.28"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Evil Dead - Hail to the King (Europe) (Disc 1).cue",
+    "bin_name": "Evil Dead - Hail to the King (Europe) (Disc 1).bin",
+    "track_counts": [
+      1,
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 405303696,
+      "md5": "d0694b144421de2aa3932145cb1e9e07",
+      "sha1": "15a24b0c92b0f6b0ba55724fd48dbb3f6b40ee57",
+      "crc32": "73c39f57"
+    },
+    "disc_fp": "7509e6ccd9a6fdca65066c512fb8b517b89238d3e19345689ea8f361983dc954",
+    "discs": [
+      {
+        "index": 1,
+        "cue_name": "Evil Dead - Hail to the King (Europe) (Disc 1).cue",
+        "bin_name": "Evil Dead - Hail to the King (Europe) (Disc 1).bin",
+        "size": 405303696,
+        "md5": "d0694b144421de2aa3932145cb1e9e07",
+        "sha1": "15a24b0c92b0f6b0ba55724fd48dbb3f6b40ee57",
+        "crc32": "73c39f57",
+        "track_count": 1,
+        "serial": "SLES-03428",
+        "disc_fp": "7509e6ccd9a6fdca65066c512fb8b517b89238d3e19345689ea8f361983dc954"
+      },
+      {
+        "index": 2,
+        "cue_name": "Evil Dead - Hail to the King (Europe) (Disc 2).cue",
+        "bin_name": "Evil Dead - Hail to the King (Europe) (Disc 2).bin",
+        "size": 634343808,
+        "md5": "c292613ab14f92d9b321b3d41d7d0a06",
+        "sha1": "48e701d3ca0a81d56ef17694f3514135834bdaa5",
+        "crc32": "6575e112",
+        "track_count": 1,
+        "serial": "SLES-13428",
+        "disc_fp": "c921e3233b22b909cc1c3749c2407cebfdad9e41c9e5887ff1792662af29f2d6"
+      }
+    ]
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x8004C0C4",
+    "text_size": "0x0005C800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 1042,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

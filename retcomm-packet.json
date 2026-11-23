@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "id": "evil-dead-hail-to-the-king-psx",
+  "name": "Evil Dead - Hail to the King",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "evil-dead-hail-to-the-king-recomp",
+  "rom_identity": {
+    "crc32": [
+      "73c39f57",
+      "6575e112"
+    ],
+    "md5": [
+      "d0694b144421de2aa3932145cb1e9e07",
+      "c292613ab14f92d9b321b3d41d7d0a06"
+    ],
+    "sha1": [
+      "15a24b0c92b0f6b0ba55724fd48dbb3f6b40ee57",
+      "48e701d3ca0a81d56ef17694f3514135834bdaa5"
+    ],
+    "disc_serials": [
+      "SLES-03428",
+      "SLES-13428"
+    ],
+    "sizes": [
+      405303696,
+      634343808
+    ],
+    "filenames": [
+      "Evil Dead - Hail to the King (Europe) (Disc 1).cue",
+      "Evil Dead - Hail to the King (Europe) (Disc 1).bin",
+      "Evil Dead - Hail to the King (Europe) (Disc 2).cue",
+      "Evil Dead - Hail to the King (Europe) (Disc 2).bin"
+    ],
+    "track_counts": [
+      1,
+      1
+    ],
+    "disc_fps": [
+      "7509e6ccd9a6fdca65066c512fb8b517b89238d3e19345689ea8f361983dc954",
+      "c921e3233b22b909cc1c3749c2407cebfdad9e41c9e5887ff1792662af29f2d6"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5552.BIN",
+    "profile": "SCPH5552",
+    "crc32": [
+      "d786f0b9"
+    ],
+    "md5": [
+      "32736f17079d0b2b7024407c39bd3050"
+    ],
+    "sha1": [
+      "f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0"
+    ],
+    "sha256": [
+      "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5552.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/evil-dead-hail-to-the-king-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "evil-dead-hail-to-the-king-*-windows-x64.zip",
+      "linux-x64": "evil-dead-hail-to-the-king-*-linux-x64.zip",
+      "macos-arm64": "evil-dead-hail-to-the-king-*-macos-arm64.zip",
+      "macos-x64": "evil-dead-hail-to-the-king-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "evil_dead_hail_to_the_king.exe",
+    "linux": "evil_dead_hail_to_the_king",
+    "macos": "evil_dead_hail_to_the_king"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/evil-dead-hail-to-the-king-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

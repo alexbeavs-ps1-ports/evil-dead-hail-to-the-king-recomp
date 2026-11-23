@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Evil Dead - Hail to the King"
+id = "SLES-03428"
+players = 1
+exe = "disc/SLES_034.28"
+disc = "disc/Evil Dead - Hail to the King (Europe) (Disc 1).cue"
+discs = ["disc/Evil Dead - Hail to the King (Europe) (Disc 1).cue", "disc/Evil Dead - Hail to the King (Europe) (Disc 2).cue"]
+disc_serials = ["SLES-03428", "SLES-13428"]
+load_address = "0x80010000"
+entry_pc = "0x8004C0C4"
+text_size = "0x0005C800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Evil Dead - Hail to the King (Europe) (Disc 1).bin"
+cue_name = "Evil Dead - Hail to the King (Europe) (Disc 1).cue"
+boot_exe = "SLES_034.28"
+known_sizes = [405303696]
+known_md5 = [
+  "d0694b144421de2aa3932145cb1e9e07",
+]
+known_sha1 = [
+  "15a24b0c92b0f6b0ba55724fd48dbb3f6b40ee57",
+]
+known_crc32 = [
+  "73c39f57",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Evil Dead - Hail to the King Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "7509e6ccd9a6fdca65066c512fb8b517b89238d3e19345689ea8f361983dc954"
